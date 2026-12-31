@@ -44,7 +44,7 @@ Umono runs in the terminal until you stop it with <kbd>Ctrl</kbd>+<kbd>C</kbd>. 
 | `umono down` | Stops Umono |
 | `umono restart` | Stops and starts Umono. `-d` starts it in the background |
 
-Open the admin panel at `http://127.0.0.1:8999/admin` and sign in with the account you chose.
+Open the admin panel at `http://127.0.0.1:8999/admin` and sign in with the account you chose. Umono limits sign-in attempts and recognizes your browser from then on: see [Signing in](/getting-started/signing-in/).
 
 ## Write the home page
 

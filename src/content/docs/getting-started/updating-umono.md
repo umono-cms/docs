@@ -2,7 +2,7 @@
 title: Updating Umono
 description: Move a site to the latest Umono release with umono upgrade.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 Since v0.11, Umono applies patches by itself ([Automatic updates](/getting-started/automatic-updates/)). This page is about updating by hand.

@@ -2,7 +2,7 @@
 title: Automatic updates
 description: How Umono checks for new releases and applies them by itself, what to do when an update is stuck, and how to go back to the previous version.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 Umono checks for new releases and applies patches by itself, so security fixes reach your site without you doing anything. The settings and the status are in the admin panel, under **Settings → Updates**. Since v0.11.
