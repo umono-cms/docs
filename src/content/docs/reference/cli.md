@@ -61,6 +61,8 @@ Generates `UMONO_SECRET`, the key that encrypts stored secrets such as storage c
 
 Generates a new `UMONO_SECRET` and re-encrypts every stored secret with it. The old `.env` is kept as `.env.old` while the rotation runs and removed when it succeeds. Stops without changing anything when there is no `umono.db` in the directory. Umono must be stopped.
 
+Since Umono v0.11.1, the rotation also makes Umono forget the [browsers it recognizes](/getting-started/signing-in/#recognized-browsers) at sign-in. Each one is recognized again after you sign in with it.
+
 ### `umono version`
 
 Prints the version of the CLI.
