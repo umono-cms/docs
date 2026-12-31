@@ -2,7 +2,7 @@
 title: Docker
 description: Run Umono with Docker when you do not want to install the CLI on your machine, and how to update, refresh and back up such a site.
 sidebar:
-  order: 5
+  order: 6
 ---
 
 This page is for those who do not want to install the Umono CLI on their machine. **It is not the recommended way to run Umono.** The recommended way is the [CLI](/getting-started/installation/): it has fewer parts to keep up to date. Since v0.11.
