@@ -15,7 +15,7 @@ When no attempt is left, Umono refuses the next one without checking the passwor
 
 > Too many sign-in attempts. Wait a few seconds and try again. If this continues, use a browser you have signed in with before.
 
-If you mistyped your password too often, wait a few seconds and try again. There is no longer lock, and what you typed stays in the form. The limit cannot be changed or turned off.
+If you mistyped your password too often, wait a few seconds and try again. You are never locked out for longer than that, and what you typed stays in the form. The limit cannot be changed or turned off.
 
 ## Recognized browsers
 
